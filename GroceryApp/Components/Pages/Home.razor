@@ -49,7 +49,7 @@
 <div class="panel-grid">
     <article class="panel">
         <div class="panel__body">
-            <span class="feature__icon"><Icon Name="graph-up" Size="18" /></span>
+            <Icon Name="graph-up" Size="18" CssClass="feature__glyph" />
             <h3 class="feature__title">Dashboard</h3>
             <p class="feature__text">
                 What the stock is worth, what it would earn, what has moved in the last thirty days and
@@ -60,7 +60,7 @@
 
     <article class="panel">
         <div class="panel__body">
-            <span class="feature__icon"><Icon Name="activity" Size="18" /></span>
+            <Icon Name="activity" Size="18" CssClass="feature__glyph" />
             <h3 class="feature__title">A sense of time</h3>
             <p class="feature__text">
                 Every movement is logged, so the app can work out how fast things sell, how long the stock
@@ -71,7 +71,7 @@
 
     <article class="panel">
         <div class="panel__body">
-            <span class="feature__icon"><Icon Name="funnel-fill" Size="18" /></span>
+            <Icon Name="funnel-fill" Size="18" CssClass="feature__glyph" />
             <h3 class="feature__title">Find anything</h3>
             <p class="feature__text">
                 Search by name, code, supplier or tag, narrow by category, stock position and value band,
@@ -82,7 +82,7 @@
 
     <article class="panel">
         <div class="panel__body">
-            <span class="feature__icon"><Icon Name="search" Size="18" /></span>
+            <Icon Name="search" Size="18" CssClass="feature__glyph" />
             <h3 class="feature__title">Keyboard first</h3>
             <p class="feature__text">
                 <kbd class="palette__key">Ctrl</kbd> <kbd class="palette__key">K</kbd> opens a palette over
@@ -95,7 +95,7 @@
 
     <article class="panel">
         <div class="panel__body">
-            <span class="feature__icon"><Icon Name="plus-lg" Size="18" /></span>
+            <Icon Name="plus-lg" Size="18" CssClass="feature__glyph" />
             <h3 class="feature__title">The catalogue</h3>
             <p class="feature__text">
                 Add, edit and delete items, with name, category, price, cost and stock all validated.
@@ -105,7 +105,7 @@
 
     <article class="panel">
         <div class="panel__body">
-            <span class="feature__icon"><Icon Name="grid-3x3-gap" Size="18" /></span>
+            <Icon Name="grid-3x3-gap" Size="18" CssClass="feature__glyph" />
             <h3 class="feature__title">Five categories</h3>
             <p class="feature__text">
                 Fruits, vegetables, meats, cheeses and breads, grouped into cards with a count for each.
@@ -115,7 +115,7 @@
 
     <article class="panel">
         <div class="panel__body">
-            <span class="feature__icon"><Icon Name="boxes" Size="18" /></span>
+            <Icon Name="boxes" Size="18" CssClass="feature__glyph" />
             <h3 class="feature__title">Stock control</h3>
             <p class="feature__text">
                 Nudge stock straight from the list with the - and + buttons, or open an item to change
@@ -126,7 +126,7 @@
 
     <article class="panel">
         <div class="panel__body">
-            <span class="feature__icon"><Icon Name="bar-chart-fill" Size="18" /></span>
+            <Icon Name="bar-chart-fill" Size="18" CssClass="feature__glyph" />
             <h3 class="feature__title">Reports</h3>
             <p class="feature__text">
                 Profit potential, category performance, stock coverage and price bands, worked out as you go.
@@ -136,7 +136,7 @@
 
     <article class="panel">
         <div class="panel__body">
-            <span class="feature__icon"><Icon Name="file-earmark-spreadsheet" Size="18" /></span>
+            <Icon Name="file-earmark-spreadsheet" Size="18" CssClass="feature__glyph" />
             <h3 class="feature__title">Excel export</h3>
             <p class="feature__text">
                 An eight sheet workbook written as Open XML in C#, downloaded straight from the page. The last
@@ -147,7 +147,7 @@
 
     <article class="panel">
         <div class="panel__body">
-            <span class="feature__icon"><Icon Name="database" Size="18" /></span>
+            <Icon Name="database" Size="18" CssClass="feature__glyph" />
             <h3 class="feature__title">Saved in your browser</h3>
             <p class="feature__text">
                 The catalogue is kept in localStorage, so it is still there the next time you open the page.
@@ -164,25 +164,20 @@
             <h3 class="panel__title"><Icon Name="code-slash" /> Architecture</h3>
         </div>
         <div class="panel__body">
-            <ul class="list-check">
+            <ul class="list-plain">
                 <li>
-                    <Icon Name="check2-circle" CssClass="icon-sm" />
                     <span>Blazor WebAssembly on .NET 8 - C# compiled to WebAssembly and running in the browser</span>
                 </li>
                 <li>
-                    <Icon Name="check2-circle" CssClass="icon-sm" />
                     <span>Repository pattern over a storage abstraction, so the storage engine is replaceable</span>
                 </li>
                 <li>
-                    <Icon Name="check2-circle" CssClass="icon-sm" />
                     <span>localStorage persistence through JS interop, with an in-memory fallback</span>
                 </li>
                 <li>
-                    <Icon Name="check2-circle" CssClass="icon-sm" />
                     <span>Hand-written Open XML workbook writer behind the Excel export</span>
                 </li>
                 <li>
-                    <Icon Name="check2-circle" CssClass="icon-sm" />
                     <span>xUnit and NSubstitute suite covering the service, repository and export layers</span>
                 </li>
             </ul>
