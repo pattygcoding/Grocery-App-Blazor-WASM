@@ -199,14 +199,7 @@
 /* 2. Base and typography =================================================== */
 
 body {
-    /* The two radial washes are the reference sites' ambient light: mint bleeding in
-       from the top right, a cool blue from the bottom left. `fixed` keeps them pinned
-       to the viewport so they do not slide away as a long report page scrolls. */
-    background-attachment: fixed;
     background-color: var(--canvas);
-    background-image:
-        radial-gradient(1100px 520px at 78% -8%, var(--glow-a), transparent 65%),
-        radial-gradient(900px 480px at 8% 108%, var(--glow-b), transparent 70%);
     color: var(--text);
     font-family: var(--font-sans);
     font-size: var(--text-base);
@@ -566,19 +559,6 @@ code, kbd, samp {
     overflow: hidden;
     padding: var(--space-10) var(--space-8);
     position: relative;
-}
-
-.hero::before {
-    background-image: radial-gradient(currentColor 1px, transparent 1px);
-    background-size: 16px 16px;
-    color: var(--text-subtle);
-    content: "";
-    inset: 0;
-    -webkit-mask-image: radial-gradient(ellipse 75% 65% at 50% 0%, #000 25%, transparent 100%);
-    mask-image: radial-gradient(ellipse 75% 65% at 50% 0%, #000 25%, transparent 100%);
-    opacity: 0.45;
-    pointer-events: none;
-    position: absolute;
 }
 
 .hero > * { position: relative; }
