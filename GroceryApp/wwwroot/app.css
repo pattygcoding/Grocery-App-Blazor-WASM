@@ -15,7 +15,7 @@
    Palette: the ink-and-mint scheme shared by the house sites - pattygcoding.com
    (PG-Website) and connectfour.pattygcoding.com. An ink ramp (#05070c to #26303f) for
    surfaces and lines, the accent green for anything the app acts through (#8debc4 dark,
-   PG-Website's #21654e light so it stays legible on white), and IBM Plex Sans with IBM Plex Mono
+   PG-Website's #21654e light so it stays legible on white), and Geologica with Spline Sans Mono
    Mono in place of the system faces. The connection is deliberate: the sidebar header
    already mirrors Neo-Connect-Four's, and the top bar links back to the portfolio.
 
@@ -109,9 +109,9 @@
     --glow-a: rgba(12, 150, 106, 0.10);
     --glow-b: rgba(96, 132, 196, 0.12);
 
-    /* Type - the IBM Plex Sans + IBM Plex Mono pairing both reference sites load. */
-    --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    /* Type - the Geologica + Spline Sans Mono pairing both reference sites load. */
+    --font-sans: "Geologica", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-mono: "Spline Sans Mono", ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
     --text-xs: 0.75rem;
     --text-sm: 0.8125rem;
     --text-base: 0.9375rem;
